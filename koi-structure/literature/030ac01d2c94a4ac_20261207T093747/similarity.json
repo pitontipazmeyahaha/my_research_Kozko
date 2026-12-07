@@ -1,0 +1,26 @@
+{
+  "similarity_matrix": {
+    "Adachi_1989": {
+      "baseline": "Critical-point model with discrete E0, E0+Δ0, E1, E1+Δ1, E2 CPs; power-law indirect transitions; no Urbach tail; KK-consistent via KK relation",
+      "parameters": "Multiple CP parameters + broadening parameters + indirect gap energy",
+      "spectral_coverage": "0-6 eV entire range",
+      "strengths": ["Ab initio CP selection", "KK-consistent", "Wide energy range", "Good for indirect transitions"],
+      "limitations": ["No Urbach tail", "Bandgap underestimation when Urbach overlap present", "Discontinuous between absorption regions", "Lorentzian/Gaussian broadening only"]
+    },
+    "Rakić_Majewski_1996": {
+      "baseline": "Adachi-Ozaki model with Gaussian-like broadening instead of Lorentzian",
+      "parameters": "Similar CPs to Adachi + Gaussian broadening parameter + annealing fit",
+      "spectral_coverage": "0.1-6 eV",
+      "strengths": ["Simpler analytic formula", "Better GaAs/AlAs description", "0.1 eV lower bound", "Simulated annealing fitting"],
+      "limitations": ["Still no Urbach tail", "Gaussian may not capture disorder-induced tails", "Complex fitting procedure"]
+    },
+    "Lizárraga_et_al_2022": {
+      "baseline": "5-parameter modified TL models (UL, OL, ML, CL, BFL) with Urbach tail inclusion",
+      "parameters": "C (oscillator strength), β (Urbach slope), Eg (bandgap), Ec (oscillator central energy), B (oscillator broadening)",
+      "spectral_coverage": "Fundamental + high-absorption regions unified",
+      "strengths": ["Urbach tail self-consistent inclusion", "KK-consistent across all regions", "5 parameters unify fundamental+high-energy", "Tested on GaAs, InP, MAPbI3", "Direct bandgap determination without Urbach bias", "Olrdered models: UL (first-deriv continuous), OL (second-deriv continuous), BFL (band-fluctuations), ML (analytic-handled)"],
+      "limitations": ["Polylog functions not in all fitting software", "New parameter β may need physical interpretation", "Less established than Adachi for GaAs specifically"]
+    }
+  },
+  "comparison_summary": "Adachi 1989 provides a solid critical-point foundation but lacks Urbach tail modeling. Rakić-Majewski 1996 improves broadening but still misses Urbach tails. Lizárraga et al. 2022 represents the state-of-the-art alternative, offering 5-parameter models that simultaneously describe the Urbach tail, fundamental absorption, and high-absorption regions with Kramers-Kronig consistency. For GaAs specifically, the UL (Ullrich-Lorentz) and OL (O'Leary-Lorentz) models show promising results in published tests, with the BFL model offering the most physically grounded approach via band-fluctuations."
+}

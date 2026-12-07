@@ -1,0 +1,49 @@
+{
+  "judgments": [
+    {
+      "paper": "Adachi 1989",
+      "criterion": "Does the model address Urbach tails in the absorption region?",
+      "result": "No - Adachi 1989 does not include Urbach tails; this is a limitation for bandgap determination when disorder is present.",
+      "score": 4
+    },
+    {
+      "paper": "Adachi 1989",
+      "criterion": "Is the model Kramers-Kronig consistent?",
+      "result": "Yes - ε₁(ω) is obtained analytically via K-K relation from ε₂(ω) derived at critical points.",
+      "score": 5
+    },
+    {
+      "paper": "Rakić & Majewski 1996",
+      "criterion": "Does the extension improve upon Adachi for GaAs absorption region?",
+      "result": "Partially - Gaussian broadening improves consistency, but still no Urbach tail inclusion.",
+      "score": 5
+    },
+    {
+      "paper": "Rakić & Majewski 1996",
+      "criterion": "Is the model suitable for simultaneous n and k fitting?",
+      "result": "Yes - the Gaussian-broadened model provides a consistent analytic formula for GaAs and AlAs across 0.1-6 eV.",
+      "score": 4
+    },
+    {
+      "paper": "Lizárraga et al. 2022",
+      "criterion": "Does the model include Urbach tails self-consistently?",
+      "result": "Yes - all five modified TL models (CL, UL, OL, BFL, ML) self-consistently generate exponential Urbach tail below the bandgap.",
+      "score": 5
+    },
+    {
+      "paper": "Lizárraga et al. 2022",
+      "criterion": "Does the model unify fundamental+high-energy regions with few parameters?",
+      "result": "Yes - 5 parameters (C, β, E_g, E_c, B) describe the full spectral range from fundamental absorption through high-energy transitions.",
+      "score": 5
+    },
+    {
+      "paper": "Lizárraga et al. 2022",
+      "criterion": "Is the model Kramers-Kronig consistent?",
+      "result": "Yes - each model maintains KK consistency across the full spectrum, as demonstrated in the paper.",
+      "score": 5
+    }
+  ],
+  "overall_assessment": "The Adachi 1989 model scores well on KK-consistency (5/5) but lacks Urbach tail modeling (4/5 on that criterion). The Rakić-Majewski 1996 extension improves broadening but still misses Urbach tails (5/4). The Lizárraga et al. 2022 models score perfectly (5/5) on all criteria including Urbach tail inclusion, parameter unification, and KK consistency, making them clearly more effective for the absorption region problem.",
+  "research_question_answered": true,
+  "recommendation": "Proceed with Ullrich-Lorentz (UL) or Band-Fluctuations-Lorentz (BFL) model implementation for GaAs absorption region, as these directly address the limitations of Adachi 1989 identified in the research question."
+}

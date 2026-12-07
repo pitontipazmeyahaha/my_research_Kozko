@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "bindings": [
+    {
+      "skill": "koi-create-project-skill",
+      "scope": "tree",
+      "target_id": ""
+    }
+  ]
+}

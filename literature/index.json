@@ -1,0 +1,13 @@
+[
+  {
+    "run_id": "030ac01d2c94a4ac_20261207T093747",
+    "query_hash": "030ac01d2c94a4ac",
+    "question": "Based on the existing tree, methods, experimental results, and implementation of the selected model in MATLAB, propose alternative models for approximating the dispersion of the optical constants of gallium arsenide in the absorption region that may be more effective than the Adachi 1989 model using web search and works available online..",
+    "created_at": "2026-12-07T09:37:47Z",
+    "count": 4,
+    "status": "staged",
+    "cluster_backend": "cursor_chat",
+    "path": "literature/030ac01d2c94a4ac_20261207T093747",
+    "report_markdown": "literature/030ac01d2c94a4ac_20261207T093747/report.md"
+  }
+]
