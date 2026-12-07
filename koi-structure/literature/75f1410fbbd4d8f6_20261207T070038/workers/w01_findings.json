@@ -1,0 +1,25 @@
+{
+  "worker_id": "w01",
+  "partition_seed": "query_hash[:8]=75f1410f",
+  "papers_read": [
+    "Optical dispersion relations for GaP, GaAs, GaSb, InP, InAs, InSb, Al x Ga1−x As, and In1−x Gax Asy P1−y"
+  ],
+  "findings": [
+    {
+      "paper_title": "Optical dispersion relations for GaP, GaAs, GaSb, InP, InAs, InSb, Al <i>x</i> Ga1− <i>x</i> As, and In1− <i>x</i> Ga <i>x</i> As <i>y</i> P1− <i>y</i>",
+      "paper_url": "https://doi.org/10.1063/1.343580",
+      "answer": "This is the reference baseline model that alternatives must beat: it computes the optical constants of GaAs over 0–6.0 eV by deriving ε2(ω) from joint density-of-states functions at critical points and obtaining ε1(ω) analytically via the Kramers–Kronig relation; indirect transitions follow a (ℏω−EIDg)² power law, and distinct structures occur at E0, E0+Δ0, E1, E1+Δ1 and E2/E′0 (damped harmonic oscillator), with excellent agreement with experiment.",
+      "solution_summary": "Adachi 1989 critical-point joint-density-of-states model with Kramers–Kronig and damped-harmonic-oscillator critical points.",
+      "quotes": [
+        {
+          "text": "The imaginary part of the dielectric function [ε2(ω)] is derived first from the joint density-of-states functions at energies of various critical points (CPs) in the Brillouin zone; then its real part [ε1(ω)] is obtained analytically using the Kramers–Kronig relation.",
+          "why": "Defines the baseline Adachi 1989 method that alternative models are compared against."
+        },
+        {
+          "text": "Excellent agreement is achieved between our calculations and published experimental data for these semiconductors over a wide range of the photon energies.",
+          "why": "States the accuracy level of the reference model."
+        }
+      ]
+    }
+  ]
+}

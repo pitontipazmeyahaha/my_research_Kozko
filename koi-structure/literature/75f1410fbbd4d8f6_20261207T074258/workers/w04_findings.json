@@ -1,0 +1,27 @@
+{
+  "worker_id": "w04",
+  "findings": [
+    {
+      "paper_title": "Model dielectric constants of GaP, GaAs, GaSb, InP, InAs, and InSb",
+      "paper_url": "https://doi.org/10.1103/PhysRevB.35.7454",
+      "authors": "Sadao Adachi",
+      "year": 1987,
+      "answer": "Not an alternative to Adachi (1989); it is the direct precursor model in the same family. It calculates the real and imaginary dielectric-function parts via the Kramers–Kronig transformation tied to electronic band structure, revealing structures at E0, E0+Δ0, E1, E1+Δ1 and E2, with satisfactory agreement over the entire energy range for GaAs and related III–V compounds.",
+      "solution_summary": "Kramers–Kronig-based model dielectric function with critical-point structures (E0, E0+Δ0, E1, E1+Δ1, E2); the Lorentzian-broadened foundation later extended in Adachi (1989) and modified by Gaussian broadening in Rakić–Majewski (1996) and Kim et al. (1992).",
+      "quotes": [
+        {
+          "text": "A new method is described for calculation of the real and imaginary parts of the dielectric function of semiconductors at energies below and above the lowest band gaps, in which the model is based on the Kramers–Kronig transformation and strongly connected with the electronic energy-band structures of the medium.",
+          "why": "Describes the Adachi-family foundation (Kramers–Kronig + band structure) that the alternatives modify."
+        },
+        {
+          "text": "This model reveals distinct structures at energies of the E0, E0+Δ0, E1, E1+Δ1, and E2 critical points.",
+          "why": "Lists the critical points shared with the Adachi 1989 baseline."
+        },
+        {
+          "text": "Analyses are presented for GaP, GaAs, GaSb, InP, InAs, and InSb, and results are in satisfactory agreement with the experimental information over the entire range of energies.",
+          "why": "Shows the precursor's scope and accuracy, below the level claimed by the 1992/1996 alternatives."
+        }
+      ]
+    }
+  ]
+}

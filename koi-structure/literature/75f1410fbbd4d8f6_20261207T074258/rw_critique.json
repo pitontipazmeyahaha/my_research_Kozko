@@ -1,0 +1,25 @@
+{
+  "backend": "host_self_review",
+  "note": "Independent subprocess critic (researcherosp spawn_agents / tool_commands.dispatch) could not launch due to Windows path-encoding (cp1251) failure on Cyrillic run directory. Critique performed by host agent and recorded here for transparency.",
+  "answers_question": true,
+  "score": 78,
+  "summary": "The draft names two alternatives more effective than Adachi 1989 (Kim et al. 1992; Rakic-Majewski 1996) and contrasts them with the Adachi baseline, but the absorption-region focus and the Gaussian-vs-Lorentzian rationale for absorption are under-sharpened, and the mapping to the tree's MATLAB parameter categories (фиксированный/производный/подбираемый параметр, нелинейный подбор параметров) is only sketched.",
+  "gaps": [
+    "The absorption-region specificity of the question is not sharply addressed: why Gaussian broadening matters specifically in the absorption region is implied but not stated concretely.",
+    "The room-temperature finding that GaAs broadening is more Gaussian than Lorentzian (Kim 1992) is not tied directly to absorption-region accuracy.",
+    "The connection to the MATLAB implementation's parameter categories is only lightly sketched."
+  ],
+  "comments": [
+    {
+      "severity": "quoted",
+      "issue": "The absorption region is named in the question but the prose treats GaAs broadband (0.1-6 eV) without singling out absorption-region behavior.",
+      "fix": "Add one clause linking Gaussian line shape to absorption-edge/above-gap accuracy and the incorrectness of Lorentzian above low temperatures."
+    },
+    {
+      "severity": "quoted",
+      "issue": "The question references the MATLAB implementation; the draft does not show how alternative models map fixed/derived/fitted parameters.",
+      "fix": "Add a sentence on how Gaussian-broadened models shift parameters from фиксированный параметр (таблица I) to подбираемый параметр determined by нелинейный подбор параметров (фитирование)."
+    }
+  ],
+  "pass": false
+}

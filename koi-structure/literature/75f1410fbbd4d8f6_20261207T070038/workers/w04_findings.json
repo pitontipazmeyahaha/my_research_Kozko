@@ -1,0 +1,25 @@
+{
+  "worker_id": "w04",
+  "partition_seed": "query_hash[:8]=75f1410f",
+  "papers_read": [
+    "Model dielectric constants of GaP, GaAs, GaSb, InP, InAs, and InSb"
+  ],
+  "findings": [
+    {
+      "paper_title": "Model dielectric constants of GaP, GaAs, GaSb, InP, InAs, and InSb",
+      "paper_url": "https://doi.org/10.1103/PhysRevB.35.7454",
+      "answer": "Predecessor of the Adachi 1989 model: a new method for calculating the real and imaginary parts of the dielectric function below and above the lowest band gaps, based on the Kramers–Kronig transformation tied to electronic band structures, revealing structures at E0, E0+Δ0, E1, E1+Δ1 and E2; it gives refractive indices and absorption coefficients with satisfactory (not excellent) agreement over the entire energy range.",
+      "solution_summary": "Adachi 1987 Kramers–Kronig band-structure model, predecessor to Adachi 1989.",
+      "quotes": [
+        {
+          "text": "A new method is described for calculation of the real and imaginary parts of the dielectric function of semiconductors at energies below and above the lowest band gaps, in which the model is based on the Kramers-Kronig transformation and strongly connected with the electronic energy-band structures of the medium.",
+          "why": "Describes the predecessor model that Adachi 1989 builds on."
+        },
+        {
+          "text": "results are in satisfactory agreement with the experimental information over the entire range of energies.",
+          "why": "Notes only satisfactory agreement, i.e. not the more effective alternative sought."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "run_id": "75f1410fbbd4d8f6_20261207T074258",
+  "query_hash": "75f1410fbbd4d8f6",
+  "question": "Based on the existing tree, methods, experimental results, and implementation of the selected model in MATLAB, propose alternative models for approximating the dispersion of the optical constants of gallium arsenide in the absorption region that may be more effective than the Adachi 1989 model.",
+  "created_at": "2026-12-07T07:42:58Z",
+  "status": "staged",
+  "count": 4,
+  "papers": [
+    {
+      "title": "Optical dispersion relations for GaP, GaAs, GaSb, InP, InAs, InSb, Al <i>x</i> Ga1− <i>x</i> As, and In1− <i>x</i> Ga <i>x</i> As <i>y</i> P1− <i>y</i>",
+      "url": "https://doi.org/10.1063/1.343580",
+      "authors": "Sadao Adachi",
+      "year": 1989,
+      "abstract": "A method is described for calculation of the optical constants (the refractive index, extinction coefficient, and absorption coefficient) of some III-V binaries (GaP, GaAs, GaSb, InP, InAs, and InSb), ternaries (AlxGa1−xAs), and quaternaries (In1−xGaxAsyP1−y) in the entire range of photon energies (0–6.0 eV). The imaginary part of the dielectric function [ε2(ω)] is derived first from the joint density-of-states functions at energies of various critical points (CPs) in the Brillouin zone; then its real part [ε1(ω)] is obtained analytically using the Kramers–Kronig relation. The indirect band-gap transitions are also assumed to provide a gradually increasing ε2 spectrum expressed by a power law of (ℏω−EIDg)2, where ℏω is the photon energy and EIDg is the indirect band-gap energy. The optical dispersion relations are expressed in terms of these model dielectric functions. The present model reveals distinct structures in the optical constants at energies of the E0, E0+Δ0 [three-dimensional (3-D) M0 CP], E1, E1+Δ1 [3-D M1 or two-dimensional (2-D) M0 CP], and E2 or E′0 (triplet) (damped harmonic oscillator). Excellent agreement is achieved between our calculations and published experimental data for these semiconductors over a wide range of the photon energies."
+    },
+    {
+      "title": "Modeling the optical dielectric function of GaAs and AlAs: Extension of Adachi’s model",
+      "url": "https://doi.org/10.1063/1.363586",
+      "authors": "Aleksandar D. Rakić, Marian L. Majewski",
+      "year": 1996,
+      "abstract": "Optical dielectric function model of Ozaki and Adachi [J. Appl. Phys. 78, 3380 (1995)] is augmented by introducing Gaussian-like broadening function instead of Lorentzian broadening. In this way a consistent and comparatively simple analytic formula has been obtained, which accurately describes the optical dielectric function of GaAs and AlAs in a wide spectral range between 0.1 and 6 eV. The acceptance-probability-controlled simulated annealing technique was used to fit the model to experimental data."
+    },
+    {
+      "title": "Modeling the optical dielectric function of semiconductors: Extension of the critical-point parabolic-band approximation",
+      "url": "https://doi.org/10.1103/PhysRevB.45.11749",
+      "authors": "Charles C. Kim, J. W. Garland, H. Abad, P. M. Raccah",
+      "year": 1992,
+      "abstract": ""
+    },
+    {
+      "title": "Model dielectric constants of GaP, GaAs, GaSb, InP, InAs, and InSb",
+      "url": "https://doi.org/10.1103/PhysRevB.35.7454",
+      "authors": "Sadao Adachi",
+      "year": 1987,
+      "abstract": ""
+    }
+  ]
+}
