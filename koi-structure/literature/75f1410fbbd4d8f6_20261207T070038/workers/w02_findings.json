@@ -1,0 +1,29 @@
+{
+  "worker_id": "w02",
+  "partition_seed": "query_hash[:8]=75f1410f",
+  "papers_read": [
+    "Modeling the optical dielectric function of GaAs and AlAs: Extension of Adachi's model"
+  ],
+  "findings": [
+    {
+      "paper_title": "Modeling the optical dielectric function of GaAs and AlAs: Extension of Adachi's model",
+      "paper_url": "https://doi.org/10.1063/1.363586",
+      "answer": "Extends the Ozaki–Adachi model by replacing Lorentzian broadening with a Gaussian-like broadening function, yielding a consistent, comparatively simple analytic formula that accurately describes the dielectric function of GaAs and AlAs from 0.1 to 6 eV; parameters are fitted to experimental data with acceptance-probability-controlled simulated annealing — a candidate alternative more effective than Adachi 1989.",
+      "solution_summary": "Ozaki–Adachi extension with Gaussian-like broadening and simulated-annealing fitting.",
+      "quotes": [
+        {
+          "text": "Optical dielectric function model of Ozaki and Adachi [J. Appl. Phys. 78, 3380 (1995)] is augmented by introducing Gaussian-like broadening function instead of Lorentzian broadening.",
+          "why": "Proposes Gaussian instead of Lorentzian broadening as the key improvement."
+        },
+        {
+          "text": "In this way a consistent and comparatively simple analytic formula has been obtained, which accurately describes the optical dielectric function of GaAs and AlAs in a wide spectral range between 0.1 and 6 eV.",
+          "why": "Claims accuracy over a wide range, relevant to the absorption region."
+        },
+        {
+          "text": "The acceptance-probability-controlled simulated annealing technique was used to fit the model to experimental data.",
+          "why": "Describes the nonlinear parameter fitting method."
+        }
+      ]
+    }
+  ]
+}

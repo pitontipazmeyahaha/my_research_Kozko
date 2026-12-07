@@ -1,0 +1,27 @@
+{
+  "worker_id": "w01",
+  "findings": [
+    {
+      "paper_title": "Optical dispersion relations for GaP, GaAs, GaSb, InP, InAs, InSb, AlxGa1−xAs, and In1−xGaxAsyP1−y",
+      "paper_url": "https://doi.org/10.1063/1.343580",
+      "authors": "Sadao Adachi",
+      "year": 1989,
+      "answer": "This is the baseline Adachi (1989) model itself, not an alternative to it. It computes the optical constants of GaAs over 0–6 eV by deriving ε2(ω) from joint density-of-states at critical points and obtaining ε1(ω) via the Kramers–Kronig relation, with damped-harmonic-oscillator terms at E0, E0+Δ0, E1, E1+Δ1 and E2/E′0, and a power-law (ℏω−EIDg)² treatment of indirect transitions. Parameters are taken from таблица I of the publication.",
+      "solution_summary": "Model dielectric function from critical-point joint density of states, damped harmonic-oscillator (Lorentzian-broadened) CP terms, Kramers–Kronig transformation, and power-law indirect-band-gap transitions; parameters fixed from таблица I of Adachi (1989), with ħω_q (hw_q) setting the phonon energy and E_ch (Ech) the energy cutoff for indirect transitions.",
+      "quotes": [
+        {
+          "text": "The imaginary part of the dielectric function [ε2(ω)] is derived first from the joint density-of-states functions at energies of various critical points (CPs) in the Brillouin zone; then its real part [ε1(ω)] is obtained analytically using the Kramers–Kronig relation.",
+          "why": "Describes the core Adachi 1989 method that the alternative models are compared against."
+        },
+        {
+          "text": "The indirect band-gap transitions are also assumed to provide a gradually increasing ε2 spectrum expressed by a power law of (ℏω−EIDg)2, where ℏω is the photon energy and EIDg is the indirect band-gap energy.",
+          "why": "Specifies the indirect-transition treatment with phonon energy ħω_q (hw_q) and cutoff E_ch (Ech) used in the baseline."
+        },
+        {
+          "text": "Excellent agreement is achieved between our calculations and published experimental data for these semiconductors over a wide range of the photon energies.",
+          "why": "Establishes the baseline accuracy level that alternative models must exceed."
+        }
+      ]
+    }
+  ]
+}

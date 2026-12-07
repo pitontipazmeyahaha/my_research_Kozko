@@ -1,0 +1,71 @@
+{
+  "run_id": "75f1410fbbd4d8f6_20261207T070038",
+  "edges": [
+    {
+      "a": "Optical dispersion relations for GaP, GaAs, GaSb, InP, InAs, InSb, Al <i>x</i> Ga1− <i>x</i> As, and In1− <i>x</i> Ga <i>x</i> As <i>y</i> P1− <i>y</i>",
+      "b": "Model dielectric constants of GaP, GaAs, GaSb, InP, InAs, and InSb",
+      "similar_votes": 2,
+      "dissimilar_votes": 0,
+      "mean_confidence": 0.95,
+      "rationales": [
+        "Same author and same solution family: Adachi 1987 is the direct predecessor of Adachi 1989, both Kramers–Kronig band-structure critical-point models.",
+        "w04 (read Adachi 1987): similar to Adachi 1989, conf 0.95."
+      ]
+    },
+    {
+      "a": "Optical dispersion relations for GaP, GaAs, GaSb, InP, InAs, InSb, Al <i>x</i> Ga1− <i>x</i> As, and In1− <i>x</i> Ga <i>x</i> As <i>y</i> P1− <i>y</i>",
+      "b": "Modeling the optical dielectric function of GaAs and AlAs: Extension of Adachi's model",
+      "similar_votes": 2,
+      "dissimilar_votes": 0,
+      "mean_confidence": 0.825,
+      "rationales": [
+        "Rakić & Majewski 1996 explicitly extends the Ozaki–Adachi model family, so it belongs to the same critical-point solution lineage as Adachi 1989.",
+        "w01 (read Adachi 1989): similar, conf 0.8; w02 (read Rakić & Majewski 1996): similar to Adachi 1989, conf 0.85."
+      ]
+    },
+    {
+      "a": "Modeling the optical dielectric function of GaAs and AlAs: Extension of Adachi's model",
+      "b": "Modeling the optical dielectric function of semiconductors: Extension of the critical-point parabolic-band approximation",
+      "similar_votes": 2,
+      "dissimilar_votes": 0,
+      "mean_confidence": 0.8,
+      "rationales": [
+        "Both replace Lorentzian with Gaussian-like broadening, cover the full photon-energy range for GaAs, and claim better quantitative agreement than earlier models.",
+        "w02 (read Rakić & Majewski 1996): similar to Kim et al. 1992, conf 0.8; w03 (read Kim et al. 1992): similar to Rakić & Majewski 1996, conf 0.8."
+      ]
+    },
+    {
+      "a": "Optical dispersion relations for GaP, GaAs, GaSb, InP, InAs, InSb, Al <i>x</i> Ga1− <i>x</i> As, and In1− <i>x</i> Ga <i>x</i> As <i>y</i> P1− <i>y</i>",
+      "b": "Modeling the optical dielectric function of semiconductors: Extension of the critical-point parabolic-band approximation",
+      "similar_votes": 0,
+      "dissimilar_votes": 2,
+      "mean_confidence": 0.65,
+      "rationales": [
+        "Kim et al. 1992 explicitly positions itself as more generally valid than the model of Adachi and uses a different mechanism (full density of states, no arbitrary cutoffs) than Adachi 1989.",
+        "w01 (read Adachi 1989): dissimilar, conf 0.6; w03 (read Kim et al. 1992): dissimilar to Adachi 1989, conf 0.7."
+      ]
+    },
+    {
+      "a": "Modeling the optical dielectric function of GaAs and AlAs: Extension of Adachi's model",
+      "b": "Model dielectric constants of GaP, GaAs, GaSb, InP, InAs, and InSb",
+      "similar_votes": 0,
+      "dissimilar_votes": 2,
+      "mean_confidence": 0.6,
+      "rationales": [
+        "Rakić & Majewski 1996 replaces the Lorentzian broadening that characterises the Adachi line, whereas Adachi 1987 is the Lorentzian-based Adachi predecessor.",
+        "w02 (read Rakić & Majewski 1996): dissimilar to Adachi 1987, conf 0.6; w04 (read Adachi 1987): dissimilar to Rakić & Majewski 1996, conf 0.6."
+      ]
+    },
+    {
+      "a": "Modeling the optical dielectric function of semiconductors: Extension of the critical-point parabolic-band approximation",
+      "b": "Model dielectric constants of GaP, GaAs, GaSb, InP, InAs, and InSb",
+      "similar_votes": 0,
+      "dissimilar_votes": 2,
+      "mean_confidence": 0.7,
+      "rationales": [
+        "Kim et al. 1992 is a distinct full-density-of-states alternative, while Adachi 1987 is the Adachi line it contrasts with.",
+        "w03 (read Kim et al. 1992): dissimilar to Adachi 1987, conf 0.7; w04 (read Adachi 1987): dissimilar to Kim et al. 1992, conf 0.7."
+      ]
+    }
+  ]
+}

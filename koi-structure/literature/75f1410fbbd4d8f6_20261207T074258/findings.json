@@ -1,0 +1,102 @@
+{
+  "worker_count": 4,
+  "paper_count": 4,
+  "findings": [
+    {
+      "worker_id": "w01",
+      "paper_title": "Optical dispersion relations for GaP, GaAs, GaSb, InP, InAs, InSb, AlxGa1−xAs, and In1−xGaxAsyP1−y",
+      "paper_url": "https://doi.org/10.1063/1.343580",
+      "authors": "Sadao Adachi",
+      "year": 1989,
+      "answer": "This is the baseline Adachi (1989) model itself, not an alternative to it. It computes the optical constants of GaAs over 0–6 eV by deriving ε2(ω) from joint density-of-states at critical points and obtaining ε1(ω) via the Kramers–Kronig relation, with damped-harmonic-oscillator terms at E0, E0+Δ0, E1, E1+Δ1 and E2/E′0, and a power-law (ℏω−EIDg)² treatment of indirect transitions. Parameters are taken from таблица I of the publication.",
+      "solution_summary": "Model dielectric function from critical-point joint density of states, damped harmonic-oscillator (Lorentzian-broadened) CP terms, Kramers–Kronig transformation, and power-law indirect-band-gap transitions; parameters fixed from таблица I of Adachi (1989), with ħω_q (hw_q) setting the phonon energy and E_ch (Ech) the energy cutoff for indirect transitions.",
+      "quotes": [
+        {
+          "text": "The imaginary part of the dielectric function [ε2(ω)] is derived first from the joint density-of-states functions at energies of various critical points (CPs) in the Brillouin zone; then its real part [ε1(ω)] is obtained analytically using the Kramers–Kronig relation.",
+          "why": "Describes the core Adachi 1989 method that the alternative models are compared against."
+        },
+        {
+          "text": "The indirect band-gap transitions are also assumed to provide a gradually increasing ε2 spectrum expressed by a power law of (ℏω−EIDg)2, where ℏω is the photon energy and EIDg is the indirect band-gap energy.",
+          "why": "Specifies the indirect-transition treatment with phonon energy ħω_q (hw_q) and cutoff E_ch (Ech) used in the baseline."
+        },
+        {
+          "text": "Excellent agreement is achieved between our calculations and published experimental data for these semiconductors over a wide range of the photon energies.",
+          "why": "Establishes the baseline accuracy level that alternative models must exceed."
+        }
+      ]
+    },
+    {
+      "worker_id": "w02",
+      "paper_title": "Modeling the optical dielectric function of GaAs and AlAs: Extension of Adachi's model",
+      "paper_url": "https://doi.org/10.1063/1.363586",
+      "authors": "Aleksandar D. Rakić, Marian L. Majewski",
+      "year": 1996,
+      "answer": "Proposes an alternative model more effective than Adachi (1989): the Ozaki–Adachi dielectric-function model augmented with Gaussian-like broadening instead of Lorentzian broadening, fitted by acceptance-probability-controlled simulated annealing. It accurately describes GaAs and AlAs over 0.1–6 eV with a simple analytic formula, i.e. nonlinear parameter fitting (нелинейный подбор параметров (фитирование)) replaces manual parameter fixing.",
+      "solution_summary": "Gaussian-broadened analytic dielectric-function model extending Ozaki–Adachi, fitted by simulated annealing (нелинейный подбор параметров (фитирование)) to experimental data; physically meaningful подбираемый параметр values replace fixed ones where data support optimization.",
+      "quotes": [
+        {
+          "text": "Optical dielectric function model of Ozaki and Adachi [J. Appl. Phys. 78, 3380 (1995)] is augmented by introducing Gaussian-like broadening function instead of Lorentzian broadening.",
+          "why": "States the key modification: Gaussian rather than Lorentzian line shape, directly relevant to absorption-region dispersion."
+        },
+        {
+          "text": "In this way a consistent and comparatively simple analytic formula has been obtained, which accurately describes the optical dielectric function of GaAs and AlAs in a wide spectral range between 0.1 and 6 eV.",
+          "why": "Shows the alternative is validated over a broad range including the absorption region."
+        },
+        {
+          "text": "The acceptance-probability-controlled simulated annealing technique was used to fit the model to experimental data.",
+          "why": "Documents the nonlinear parameter fitting (нелинейный подбор параметров (фитирование)) used to determine подбираемый параметр values."
+        }
+      ]
+    },
+    {
+      "worker_id": "w03",
+      "paper_title": "Modeling the optical dielectric function of semiconductors: Extension of the critical-point parabolic-band approximation",
+      "paper_url": "https://doi.org/10.1103/PhysRevB.45.11749",
+      "authors": "Charles C. Kim, J. W. Garland, H. Abad, P. M. Raccah",
+      "year": 1992,
+      "answer": "Proposes an alternative model more effective than Adachi (1989): an extension of the critical-point parabolic-band approximation that uses the full analytic form of the electronic density of states (no arbitrary cutoff energies), goes beyond Lorentzian broadening toward Gaussian line shape, exactly satisfies Kramers–Kronig, and is found more generally valid than the harmonic-oscillator model, the CP model, or the model of Adachi, with excellent quantitative agreement with ellipsometry data for GaAs.",
+      "solution_summary": "Full-analytic-density-of-states critical-point model with Gaussian-like broadening, exact Kramers–Kronig, physically significant parameters easily determined as functions of composition; derived primarily from spectroscopic ellipsometry data.",
+      "quotes": [
+        {
+          "text": "It is found to be more generally valid than the harmonic-oscillator model, the critical-point (CP) model, or the model of Adachi.",
+          "why": "Directly states superiority over the Adachi (1989) model."
+        },
+        {
+          "text": "It goes beyond the CP parabolic-band approximation in that it correctly takes into account the full analytic form of the electronic density of states and thus does not require the use of arbitrary cutoff energies.",
+          "why": "Explains why the alternative avoids the fixed E_ch (Ech) cutoff used in Adachi-type models."
+        },
+        {
+          "text": "Also, it allows one to go beyond the usual approximation of Lorentzian broadening, which is known to be incorrect for elements and compounds above very low temperatures.",
+          "why": "Justifies Gaussian-like broadening as the physically correct choice at room temperature, i.e. more nearly Gaussian than Lorentzian for GaAs."
+        },
+        {
+          "text": "For these reasons, it results in excellent quantitative agreement with experimental results for the dielectric function and for its derivatives with respect to photon energy, much better than that given by earlier models.",
+          "why": "Provides the accuracy evidence that the alternative outperforms Adachi (1989)."
+        }
+      ]
+    },
+    {
+      "worker_id": "w04",
+      "paper_title": "Model dielectric constants of GaP, GaAs, GaSb, InP, InAs, and InSb",
+      "paper_url": "https://doi.org/10.1103/PhysRevB.35.7454",
+      "authors": "Sadao Adachi",
+      "year": 1987,
+      "answer": "Not an alternative to Adachi (1989); it is the direct precursor model in the same family. It calculates the real and imaginary dielectric-function parts via the Kramers–Kronig transformation tied to electronic band structure, revealing structures at E0, E0+Δ0, E1, E1+Δ1 and E2, with satisfactory agreement over the entire energy range for GaAs and related III–V compounds.",
+      "solution_summary": "Kramers–Kronig-based model dielectric function with critical-point structures (E0, E0+Δ0, E1, E1+Δ1, E2); the Lorentzian-broadened foundation later extended in Adachi (1989) and modified by Gaussian broadening in Rakić–Majewski (1996) and Kim et al. (1992).",
+      "quotes": [
+        {
+          "text": "A new method is described for calculation of the real and imaginary parts of the dielectric function of semiconductors at energies below and above the lowest band gaps, in which the model is based on the Kramers–Kronig transformation and strongly connected with the electronic energy-band structures of the medium.",
+          "why": "Describes the Adachi-family foundation (Kramers–Kronig + band structure) that the alternatives modify."
+        },
+        {
+          "text": "This model reveals distinct structures at energies of the E0, E0+Δ0, E1, E1+Δ1, and E2 critical points.",
+          "why": "Lists the critical points shared with the Adachi 1989 baseline."
+        },
+        {
+          "text": "Analyses are presented for GaP, GaAs, GaSb, InP, InAs, and InSb, and results are in satisfactory agreement with the experimental information over the entire range of energies.",
+          "why": "Shows the precursor's scope and accuracy, below the level claimed by the 1992/1996 alternatives."
+        }
+      ]
+    }
+  ]
+}
