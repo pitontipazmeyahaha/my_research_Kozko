@@ -1,6 +1,0 @@
-{
-  "critique": "The related work draft successfully compares alternative models to Adachi 1989 for GaAs optical constants dispersion in the absorption region. All four selected papers are covered with TLDR, answer to the question, and relevant quotes. The comparison clearly identifies Adachi's limitations (no Urbach tail, bandgap bias, discontinuous regions) and how the Lizárraga et al. 2022 models address these. However, the critique should note: (1) the Kim et al. 1992 paper abstract was unavailable, which limits the comparison; (2) more specific quantitative comparison data (error metrics, R² values) from the Lizárraga paper on GaAs would strengthen the claims; (3) the Rakić-Majewski 1996 model, while improving broadening, still doesn't solve the Urbach tail problem central to the research question. The draft answers the research question but could benefit from more specific GaAs-focused quantitative results.",
-  "answered_research_question": true,
-  "requires_revision": true,
-  "revision_focus": "Add more specific GaAs quantitative results from Lizárraga et al., address the unavailable Kim et al. abstract, and ensure the report explicitly states the scope of each model's applicability to GaAs absorption region."
-}
