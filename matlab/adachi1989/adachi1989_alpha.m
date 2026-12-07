@@ -1,34 +1,41 @@
 function alpha = adachi1989_alpha(k, lambda_nm)
-% ADACHI1989_ALPHA Коэффициент поглощения alpha [см^-1].
+% ADACHI1989_ALPHA Коэффициент поглощения α [см^-1].
 %
-% SYNTAX:  alpha = adachi1989_alpha(k, lambda_nm)
+% SYNTAX: alpha = adachi1989_alpha(k, lambda_nm)
 %
 % Вход:
-%   k — коэффициент экстинкции (безразмерно);
-%   lambda_nm — длина волна в нм.
+%   k — коэффициент экстинкции, безразмерно;
+%   lambda_nm — длина волны в нм.
 %
 % Выход:
 %   alpha — коэффициент поглощения [см^-1].
 %
-% Формула:
-%   alpha = 4 * pi * k * 1e7 / lambda_nm
-% где 1e7 — перевод нм в см (1 нм = 1e-7 см), т.е.
-%   alpha [см^-1] = 4*pi*k / lambda[см] = 4*pi*k / (lambda_nm * 1e-7).
-%
-% Единицы: k — безразмерно, lambda_nm [нм], alpha [см^-1].
-%
-% Векторная поддержка: lambda_nm и k могут быть массивами одинакового размера.
+% Формула Adachi (1989), уравнение (4); стандартная связь α=4πk/λ:
+%   α[см^-1] = 4*pi*k / lambda[см] = 4*pi*k * 1e7 / lambda_nm
+% поскольку 1 нм = 1e-7 см. Используется та же k, что и для n из ε.
+% Векторные входы одинакового размера поддерживаются.
+% Неконечные значения НЕ заменяются нулями; предупреждение выводится.
 
+    k_in = k;
+    lambda_in = lambda_nm;
     k = k(:);
     lambda_nm = lambda_nm(:);
 
-    if ~isequal(size(k), size(lambda_nm))
+    if ~isequal(size(k_in), size(lambda_in))
         error('adachi1989_alpha: k и lambda_nm должны иметь одинаковый размер.');
     end
-    if any(lambda_nm <= 0)
-        error('adachi1989_alpha: lambda_nm должно быть положительным (нм).');
+    if any(~isfinite(lambda_nm)) || any(lambda_nm <= 0)
+        error('adachi1989_alpha: lambda_nm должно быть положительным и конечным (нм).');
     end
 
     alpha = 4 * pi * k .* 1e7 ./ lambda_nm;  % см^-1
-    alpha(~isfinite(alpha)) = 0;
+
+    if ~isvector(k_in) || ~isvector(lambda_in)
+        alpha = reshape(alpha, size(k_in));
+    end
+
+    if any(~isfinite(alpha))
+        warning('adachi1989_alpha:nonfinite', ...
+            'adachi1989_alpha: неконечное α; не заменяется нулём.');
+    end
 end
